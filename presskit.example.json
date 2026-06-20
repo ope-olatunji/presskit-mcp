@@ -1,0 +1,73 @@
+{
+  "product": {
+    "name": "OpenCrater",
+    "url": "https://opencrater.to",
+    "taglines": [
+      "Earn from your terminal",
+      "The attention network for the terminal",
+      "Get paid for the AI coding you already do",
+      "Get paid for using Claude Code, Codex & Grok",
+      "Earn AI compute and USDC for the coding you already do"
+    ],
+    "one_liner": "OpenCrater is the attention network for the terminal: developers earn AI compute as a CLI user, and real USDC as a package maintainer, paid every 48 hours.",
+    "descriptions": {
+      "short": "Earn AI compute and USDC for the coding you already do in AI coding CLIs, through opt-in Blips shown in the terminal.",
+      "medium": "Get paid for using Claude Code, Codex, Grok, Copilot and Antigravity. Developers earn AI compute, and package and MCP-server maintainers earn USDC, for the coding they already do, via opt-in Blips shown in the terminal.",
+      "long": "OpenCrater is the attention network for the terminal. Developers earn AI compute for the coding they already do across Claude Code, Codex, Gemini, Copilot, Grok and Antigravity, and package, MCP-server and AI-agent-tool maintainers earn real USDC, paid every 48 hours. It runs on opt-in, clearly labeled Blips shown in the terminal, with a one-command opt-out. We never read your code, prompts, or files. The SDK is installable today and the network is open to the public."
+    },
+    "categories": ["Developer Tools", "AI", "CLI / Terminal", "Developer Monetization", "SDK / API", "Fintech"],
+    "pricing": "Free for developers. Developers get paid to use it.",
+    "socials": {
+      "x": "@opencratr",
+      "instagram": "@opencrater",
+      "github": "open-crater",
+      "youtube": "@OpenCrater"
+    },
+    "video": "https://youtu.be/GeX0B8Fd5xM",
+    "assets": {
+      "logo": "./assets/logo.png",
+      "screenshots": ["./assets/screenshot-1.png", "./assets/screenshot-2.png", "./assets/screenshot-3.png"]
+    }
+  },
+  "founder": {
+    "name": "Ope Olatunji",
+    "bio": "Self-taught developer building OpenCrater, the attention network for the terminal. Previously built AgenticMail, communication infrastructure for AI agents, with 185,000+ downloads and 44,000+ tool calls.",
+    "location": "Charlotte, North Carolina",
+    "links": {
+      "website": "https://opeolatunji.me",
+      "github": "https://github.com/ope-olatunji",
+      "x": "https://x.com/mro2a2",
+      "linkedin": "https://www.linkedin.com/in/ope-olatunji"
+    },
+    "projects": [
+      { "name": "AgenticMail", "url": "https://agenticmail.io", "description": "Email, SMS, and voice infrastructure for AI agents. 185,000+ downloads, 44,000+ tool calls." },
+      { "name": "Fola Form", "url": "https://folaform.com", "description": "AI tool that automatically fills out USCIS immigration forms." },
+      { "name": "Sleep Rescue", "url": "https://apps.apple.com/us/app/sleep-rescue/id6749784294", "description": "iOS app." },
+      { "name": "DateGPT", "url": "https://apps.apple.com/us/app/dategpt-ai-dating-coach/id6749434056", "description": "AI dating coach, iOS app." },
+      { "name": "TaxMe AI", "description": "AI tax-filing platform, co-founded with six classmates in 2024, wound down in 2026." },
+      { "name": "My Peoples Card", "url": "https://mypeoplescard.com", "description": "Career platform with profiles, job postings, and recruitment." },
+      { "name": "Velanta Gym", "url": "https://velantagym.com", "description": "Fitness website." },
+      { "name": "2Sabi", "description": "Sports-prediction marketplace with Nigeria-focused engines." }
+    ],
+    "work_history": [
+      { "company": "OpenCrater", "title": "Founder", "dates": "2026 - Present" },
+      { "company": "AgenticMail", "title": "Creator & Lead Developer", "dates": "Feb 2026 - Present" },
+      { "company": "Vialto Partners", "title": "Global Mobility", "dates": "Apr 2025 - Present" }
+    ],
+    "story": {
+      "most_impressive": "I built AgenticMail solo: communication infrastructure giving AI agents real email, SMS, and voice identities. It has passed 185,000 downloads and 44,000 agent tool calls.",
+      "why_this_idea": "I live in the problem. I spend my days inside AI coding tools and ship in this exact ecosystem, and I saw that maintainers capture almost none of the value they create while developers give away their terminal attention for free."
+    }
+  },
+  "voice": {
+    "rules": [
+      "No emoji in any copy.",
+      "No em dashes or double hyphens; they read as AI-generated. Use commas and periods.",
+      "Dev-to-dev, concrete, plain text.",
+      "An ad is a Blip, never an ad.",
+      "Never describe the SDK as open source."
+    ],
+    "avoid": ["—", "–", "--"],
+    "no_emoji": true
+  }
+}
