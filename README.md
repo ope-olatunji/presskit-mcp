@@ -13,9 +13,9 @@ It came out of a very real afternoon of submitting one product to a dozen direct
 ## Install
 
 ```bash
-npm install -g presskit-mcp
+npm install -g @ope-olatunji/presskit-mcp
 # or run on demand
-npx presskit-mcp
+npx @ope-olatunji/presskit-mcp
 ```
 
 ## Configure
@@ -23,7 +23,7 @@ npx presskit-mcp
 Copy the example and edit it, then point the server at it:
 
 ```bash
-cp node_modules/presskit-mcp/presskit.example.json ./presskit.json
+cp node_modules/@ope-olatunji/presskit-mcp/presskit.example.json ./presskit.json
 export PRESSKIT_CONFIG=./presskit.json   # optional; ./presskit.json is auto-detected
 ```
 
@@ -40,7 +40,7 @@ Claude Code / Claude Desktop (`mcpServers` config):
   "mcpServers": {
     "presskit": {
       "command": "npx",
-      "args": ["presskit-mcp"],
+      "args": ["-y", "@ope-olatunji/presskit-mcp"],
       "env": { "PRESSKIT_CONFIG": "/absolute/path/to/presskit.json" }
     }
   }

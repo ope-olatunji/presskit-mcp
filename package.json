@@ -1,13 +1,23 @@
 {
-  "name": "presskit-mcp",
+  "name": "@ope-olatunji/presskit-mcp",
   "version": "1.0.0",
-  "description": "MCP server that serves your product & founder press/listing assets as a single source of truth — fit-to-length copy for directory forms and applications, resolved logo/screenshot paths, and a voice linter.",
+  "description": "MCP server that serves your product & founder press/listing assets as a single source of truth: fit-to-length copy for directory forms and applications, resolved logo/screenshot paths, and a voice linter.",
   "type": "module",
   "bin": {
     "presskit-mcp": "dist/index.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ope-olatunji/presskit-mcp.git"
+  },
+  "homepage": "https://github.com/ope-olatunji/presskit-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/ope-olatunji/presskit-mcp/issues"
+  },
+  "author": "Ope Olatunji",
   "files": [
     "dist",
+    "assets",
     "presskit.example.json",
     "README.md"
   ],
